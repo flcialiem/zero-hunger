@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect fill="#059669" width="400" height="300"/>
+  <g transform="translate(200,150)">
+    <circle fill="#ffffff" r="60" opacity="0.3"/>
+    <path fill="#ffffff" d="M-20,-10 L0,-30 L20,-10 L20,20 L-20,20 Z" opacity="0.8"/>
+    <path fill="#ffffff" d="M0,-30 Q-10,-40 -20,-30" opacity="0.8"/>
+  </g>
+  <text x="200" y="250" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" opacity="0.8">
+    No Image
+  </text>
+</svg>
